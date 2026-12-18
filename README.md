@@ -18,12 +18,14 @@ Graduate student at Morgan State University (M.S. Advanced Computing, graduating
 - **Best Multimodal UX**, All Things Agentic Hackathon by Google Cloud (1 of 2 winners, 1,840 submissions), for Overturn.
 - **Award**, ML Empowerment Build Challenge 2.0, for Bias-Lab.
 - **Award**, Human-AI Collaboration Challenge hosted by CEAMLS at Morgan State, for k2l-readaloud.
+- **Accepted**, IEEE ICDM 2026 (Applied Data Science track): convergent failures in clinical LLM ensembles, with Dr. Jamell Dacon.
 - **Accepted**, IEEE BIBM 2026 workshop paper on multi-omic antidepressant response prediction.
 - **4.0 GPA**, M.S. Advanced Computing, Morgan State University.
 
 ## Research
 
 - **The Semantic Gap in Behavioral Embeddings: Why Linear Methods Fail for Educational RAG in Mathematics** (EDM 2026). [Code](https://github.com/Rickygole/semantic-gap-educational-rag)
+- **Detecting and Mitigating Convergent Failures in Clinical LLM Ensembles** (IEEE ICDM 2026, Applied Data Science track, accepted). [Code and data](https://github.com/Rickygole/llm-convergent-failures)
 - **Multi-omic antidepressant response prediction** (IEEE BIBM 2026 workshop, accepted).
 - **MS thesis, Morgan State University:** where a clinical NLP pipeline fails, audited stage by stage.
 - Earlier work at ACM Learning@Scale and IEEE Cloud Summit.
